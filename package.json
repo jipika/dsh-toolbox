@@ -1,0 +1,36 @@
+{
+  "name": "dsh-toolbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Composer 工具箱：输入框右侧的插件聚合入口。其他插件往 dsh-toolbox.menu 子槽位注册菜单行即可入住。",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "meta": {
+    "title": "工具箱",
+    "description": "Composer 右侧的插件工具聚合入口：icon 按钮 + 下拉菜单。"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  }
+}
