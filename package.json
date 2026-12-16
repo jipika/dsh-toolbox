@@ -1,7 +1,6 @@
 {
-  "name": "dsh-toolbox",
+  "name": "@jipika/dsh-toolbox",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "description": "Composer 工具箱：输入框右侧的插件聚合入口。其他插件往 dsh-toolbox.menu 子槽位注册菜单行即可入住。",
   "license": "MIT",
@@ -28,9 +27,15 @@
     "lib/index.js",
     "lib/client.js",
     "README.md",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "LICENSE"
   ],
   "engines": {
     "node": "^22.19.0 || >=24.0.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-toolbox.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-toolbox#readme"
 }
